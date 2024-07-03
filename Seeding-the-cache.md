@@ -24,6 +24,7 @@ options:
   -p request_parameters, --params request_parameters
                         Pass options to tile requests, e.g. 'resamplingMethod=bilinear&defaultGridSize=20'. Defaults to None.
   --overwrite           Add --overwrite to overwrite existing tiles in the cache. Defaults to False.
+  --export-layer-json   Add --export-layer-json followed by the max zoom level to create a layer.json in the root directory.
 ```
 
 ## Example 
