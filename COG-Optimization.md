@@ -73,7 +73,7 @@ When the size of the COG is very large (multiple GB's) it results in GDAL needin
 
 ### Example
 
-Example to warp and convert a tiff, the WGS1984Quad.json can be found [HERE](https://maps.gnosis.earth/ogcapi/tileMatrixSets/WorldCRS84Quad?f=json)
+Example to warp and convert a tiff, the WGS1984Quad.json can be found [HERE](https://raw.githubusercontent.com/opengeospatial/2D-Tile-Matrix-Set/master/registry/json/WorldCRS84Quad.json)
 
 ```sh
 gdalwarp -multi -r bilinear -s_srs EPSG:<code> -t_srs EPSG:4326 in.tif out.tif
