@@ -48,3 +48,11 @@ Input datasets can encompass various types of paths, necessitating the creation 
 ```sh
 {output dir}/{hex of utf-8 encoded dataset}/{meshing method}/{z}/{x}/{y}.terrain
 ```
+
+## Generate tiles for static serving
+
+When you want to use CTOD to generate tiles that you can dump somewehere and serve outside CTOD it is likely that you also want the `tileset.json` and don't want the `.terrain` tiles to be in gzip format. Just add `--export-layer-json` and `--no-gzip` to the seed_cache script.
+
+```sh
+poetry run seed_cache --port 5001 -m grid -i https://my_cloud_storage.com/rasters/ahn4_05m_dtm_4326.vrt -o ./cache --export-layer-json --no-gzip -r 20 -z 10-11-12-13-14
+```
