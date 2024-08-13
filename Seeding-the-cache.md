@@ -25,6 +25,7 @@ options:
                         Pass options to tile requests, e.g. 'resamplingMethod=bilinear&defaultGridSize=20'. Defaults to None.
   --overwrite           Add --overwrite to overwrite existing tiles in the cache. Defaults to False.
   --export-layer-json   Add --export-layer-json followed by the max zoom level to create a layer.json in the root directory.
+  --no-gzip             Add --no-gzip to disable gzip compression. Defaults to False. Only use if you are going to statically serve the tiles and don't want to use gzip compression.
 ```
 
 ## Example 
